@@ -10,7 +10,7 @@ To write a program to implement the SVM For Spam Mail Detection.
 ## Program:
 
 ```python
-# Exp 11 – SVM for Spam Mail Detection with Visualization
+# Exp 12 – SVM for Spam Mail Detection with Visualization
 
 # 1. Import Required Libraries
 import chardet
